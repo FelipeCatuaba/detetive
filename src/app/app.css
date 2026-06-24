@@ -1,0 +1,25 @@
+.paper-sheet {
+  background-image:
+    linear-gradient(rgba(110, 92, 52, 0.16) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(110, 92, 52, 0.08) 1px, transparent 1px);
+  background-size: 100% 3.5rem, 2.25rem 100%;
+  transform: rotate(-0.2deg);
+}
+
+.paper-modal {
+  background-image:
+    linear-gradient(rgba(110, 92, 52, 0.13) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(110, 92, 52, 0.08) 1px, transparent 1px);
+  background-size: 100% 2.9rem, 2rem 100%;
+  transform: rotate(0.4deg);
+}
+
+.pen-x {
+  color: #b41524;
+  font-family: "Comic Sans MS", "Segoe Print", cursive;
+  font-size: 2.35rem;
+  font-weight: 900;
+  line-height: 1;
+  text-shadow: 0.04em 0.03em 0 rgba(130, 0, 0, 0.18);
+  transform: rotate(-10deg);
+}
